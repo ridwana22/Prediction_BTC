@@ -1,0 +1,10 @@
+{
+    "best_model_name": "GRU",
+    "window_size": 30,
+    "features": [
+        "Buka",
+        "Tinggi",
+        "Rendah"
+    ],
+    "target": "Tutup"
+}
